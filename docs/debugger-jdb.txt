@@ -1,0 +1,69 @@
+Initializing jdb ...
+> stop in com.mycompany.evotingkampus.model.SesiVoting.kirimSuara
+Deferring breakpoint com.mycompany.evotingkampus.model.SesiVoting.kirimSuara.
+It will be set after the class is loaded.
+> run
+run com.mycompany.evotingkampus.controller.SmokeCheck
+Set uncaught java.lang.Throwable
+Set deferred uncaught java.lang.Throwable
+> 
+VM Started: Set deferred breakpoint com.mycompany.evotingkampus.model.SesiVoting.kirimSuara
+OK: login admin
+OK: login pemilih
+OK: password salah
+OK: NPM kosong
+OK: tambah kandidat
+OK: nomor duplikat
+OK: nomor nol
+OK: nama kosong
+OK: password batas tiga
+OK: password pendek
+OK: NPM bukan angka
+OK: NPM ganda
+OK: hapus pemilih
+OK: daftar hanya baca
+OK: sesi tanpa kandidat
+OK: persentase nol
+OK: sesi tertutup
+OK: kode unik
+OK: ambil kode ganda
+OK: hapus setelah mengambil kode
+OK: kode milik orang lain
+OK: kode kosong
+OK: kandidat tidak ada
+
+Breakpoint hit: "thread=main", com.mycompany.evotingkampus.model.SesiVoting.kirimSuara(), line=43 bci=0
+
+main[1] where
+  [1] com.mycompany.evotingkampus.model.SesiVoting.kirimSuara (SesiVoting.java:43)
+  [2] com.mycompany.evotingkampus.model.VotingModel.kirimSuara (VotingModel.java:145)
+  [3] com.mycompany.evotingkampus.controller.SmokeCheck.lambda$cekVoting$16 (SmokeCheck.java:61)
+  [4] com.mycompany.evotingkampus.controller.SmokeCheck$$Lambda/0x00007f7d64005bf0.run (null)
+  [5] com.mycompany.evotingkampus.controller.SmokeCheck.tolak (SmokeCheck.java:93)
+  [6] com.mycompany.evotingkampus.controller.SmokeCheck.cekVoting (SmokeCheck.java:61)
+  [7] com.mycompany.evotingkampus.controller.SmokeCheck.main (SmokeCheck.java:16)
+main[1] locals
+Method arguments:
+pemilih = instance of com.mycompany.evotingkampus.model.Pemilih(id=742)
+kode = "VOTE-694983"
+kandidat = instance of com.mycompany.evotingkampus.model.Kandidat(id=744)
+Local variables:
+main[1] clear com.mycompany.evotingkampus.model.SesiVoting.kirimSuara
+Removed: breakpoint com.mycompany.evotingkampus.model.SesiVoting.kirimSuara
+main[1] cont
+> OK: tutup sesi setelah verifikasi
+OK: voting normal setelah login ulang
+OK: suara ganda
+OK: kode bekas
+OK: total dan persentase
+OK: hasil seri
+OK: ringkasan pemilih
+OK: teks rekap
+OK: konversi angka normal
+OK: batas integer
+OK: integer overflow
+OK: input bukan angka
+OK: input null
+Smoke check selesai: 36 pemeriksaan berhasil.
+
+The application exited

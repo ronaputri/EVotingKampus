@@ -1,0 +1,43 @@
+OK: login admin
+OK: login pemilih
+OK: password salah
+OK: NPM kosong
+OK: tambah kandidat
+OK: nomor duplikat
+OK: nomor nol
+OK: nama kosong
+OK: password batas tiga
+OK: password pendek
+OK: NPM bukan angka
+OK: NPM ganda
+OK: hapus pemilih
+OK: daftar hanya baca
+OK: sesi tanpa kandidat
+OK: persentase nol
+OK: sesi tertutup
+OK: kode unik
+OK: ambil kode ganda
+OK: hapus setelah mengambil kode
+OK: kode milik orang lain
+OK: kode kosong
+OK: kandidat tidak ada
+OK: tutup sesi setelah verifikasi
+OK: voting normal setelah login ulang
+OK: suara ganda
+OK: kode bekas
+OK: total dan persentase
+OK: hasil seri
+OK: ringkasan pemilih
+OK: teks rekap
+OK: konversi angka normal
+OK: batas integer
+OK: integer overflow
+OK: input bukan angka
+OK: input null
+OK: hapus kandidat normal
+OK: hapus kandidat tidak ada
+OK: hapus saat sesi terbuka
+OK: hapus kandidat bersuara
+OK: suara tetap utuh
+OK: sesi tanpa kandidat setelah hapus
+Smoke check selesai: 42 pemeriksaan berhasil.
